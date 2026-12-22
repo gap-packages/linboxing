@@ -55,13 +55,13 @@ Persons := [
 
 Status := "deposited",
 
-ArchiveURL := "http://www.cs.st-andrews.ac.uk/~pas/linboxing/linboxing-0.5.2",
+ArchiveURL := "https://github.com/gap-packages/linboxing/archive/refs/tags/Version-0.5.2",
 ArchiveFormats := ".tar.gz",
 README_URL := 
-  "http://www.cs.st-andrews.ac.uk/~pas/linboxing/README.linboxing",
+  "https://raw.githubusercontent.com/gap-packages/linboxing/HEAD/README",
 PackageInfoURL := 
-  "http://www.cs.st-andrews.ac.uk/~pas/linboxing/PackageInfo.g",
-PackageWWWHome := "http://www.cs.st-andrews.ac.uk/~pas/linboxing/",
+  "https://raw.githubusercontent.com/gap-packages/linboxing/HEAD/PackageInfo.g",
+PackageWWWHome := "https://github.com/gap-packages/linboxing",
 
 AbstractHTML := 
   "The <span class=\"pkgname\">linboxing</span> package provides kernel-level \
@@ -81,7 +81,7 @@ Dependencies := rec(
   GAP := ">=4.4",
   NeededOtherPackages := [["GAPDoc", "1.0"]],
   SuggestedOtherPackages := [],
-  ExternalConditions := [["LinBox with version >= 1.1.6", "https://www.linalg.org/"]],
+  ExternalConditions := [["LinBox with version >= 1.1.6", "https://github.com/linbox-team/linbox"]],
 ),
 
 AvailabilityTest := function()

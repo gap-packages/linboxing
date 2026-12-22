@@ -35,7 +35,7 @@ This file contains all of the pure C code that deals with GAP.
 /**
 @mainpage
 
-The %LinBox C++ library (https://www.linalg.org) performs exact linear algebra 
+The %LinBox C++ library (https://github.com/linbox-team/linbox) performs exact linear algebra 
 and provides a set of routines for the solution of linear algebra problems such 
 as rank, determinant, and the solution of linear systems. It provides 
 representations for both sparse and dense matrices over integers and

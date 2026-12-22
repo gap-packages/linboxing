@@ -83,7 +83,7 @@
       <Heading>Building and installing Givaro</Heading>
 
       LinBox uses the Givaro C++ library 
-      (<URL>http://ljk.imag.fr/CASYS/LOGICIELS/givaro/</URL>) for its field 
+      (<URL>https://casys.gricad-pages.univ-grenoble-alpes.fr/givaro/</URL>) for its field 
       representations, so this needs to be built next. Be aware that particular 
       versions of LinBox will only compile with particular versions of Givaro. 
       For LinBox version 1.1.7, we recommend Givaro version 3.3.3 of Givaro 
@@ -110,10 +110,10 @@
       this package has also been tested on version 1.1.6. It is not yet 
       compatible with newer versions of LinBox. Full installation instructions 
       come with the downloaded LinBox source archive, or are available from 
-      <URL>https://www.linalg.org/linbox-html/install-dist.html</URL>. 
+      <URL>https://web.archive.org/web/20110506003330/http://www.linalg.org/linbox-html/install-dist.html</URL>. 
 
       Download the LinBox archive from 
-      <URL>https://www.linalg.org/linbox-1.1.7.tar.gz</URL> and use the following
+      <URL>https://web.archive.org/web/20150919022134/http://www.linalg.org/linbox-1.1.7.tar.gz</URL> and use the following
       commands to extract and build it:
       <Listing>
         tar -xzf linbox-1.1.7.tar.gz
