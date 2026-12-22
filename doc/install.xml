@@ -53,7 +53,7 @@
     <Subsection Label="TheBasics">
       <Heading>Setting up base system</Heading>
 
-      Before you can build LinBox library you will need the standard tools for 
+      Before you can build the LinBox library you will need the standard tools for 
       building a package from source code, including a C++ compiler such as 
       <C>g++</C>. Also needed are three standard mathematical libraries: 
       <List>
@@ -86,7 +86,7 @@
       (<URL>http://ljk.imag.fr/CASYS/LOGICIELS/givaro/</URL>) for its field 
       representations, so this needs to be built next. Be aware that particular 
       versions of LinBox will only compile with particular versions of Givaro. 
-      For LinBox version 1.1.7, we recommend Givaro version 3.3.3 of Givaro 
+      For LinBox version 1.1.7, we recommend Givaro version 3.3.3 
       (an alternative pairing would be LinBox 1.1.6, and Givaro 3.2.16). 
       
       Download Givaro version 3.3.3 from
@@ -171,7 +171,7 @@
       <Mark><C>--with-blas=&lt;lib&gt;</C></Mark>
       <Item>specify the name of the BLAS library, or the linker flags needed to use it</Item>
       <Mark><C>--with-gmpprefix=&lt;prefix&gt;</C></Mark>
-      <Item>specify the prefix to which GMP library is installed</Item>
+      <Item>specify the prefix to which the GMP library is installed</Item>
       <Mark><C>--with-givaro=&lt;lib&gt;</C></Mark>
       <Item>specify the prefix to which Givaro was installed</Item>
       <Mark><C>--with-linboxprefix=&lt;prefix&gt;</C></Mark>
@@ -218,7 +218,7 @@
         tells &GAP; to pre-allocate some memory that LinBox should, on most 
         systems, use in preference to getting in the way of the &GAP; workspace. 
         If you set this sufficiently large (i.e. larger than the largest amount of 
-        LinBox memory than you are likely to need at one time), then &GAP; 
+        LinBox memory that you are likely to need at one time), then &GAP; 
         should be able to expand its workspace as much as it likes. For example, to 
         allocate 50Mb of memory to LinBox (enough for 100,000 small integer 
         matrix elements), use
@@ -251,8 +251,8 @@
     You can use both of these solutions at the same time, which may be a safe
     `belt and braces' approach. If you intend to regularly use the &linboxing;
     package, you can add these options to the <F>gap.sh</F> shell script, if 
-    you are using it. Future versions of &GAP; may modify GASMAN storage manager 
-    to allow the happy co-existance of &GAP; memory with <C>malloc</C>, which 
+    you are using it. Future versions of &GAP; may modify the GASMAN storage manager 
+    to allow the happy co-existence of &GAP; memory with <C>malloc</C>, which 
     would mean that these switches may eventually not be needed.
 
   </Section>

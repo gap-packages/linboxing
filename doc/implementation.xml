@@ -29,7 +29,7 @@
 <Chapter> 
   <Heading>Implementation</Heading>
   
-  The &linboxing; package consists three parts. The first part is written in
+  The &linboxing; package consists of three parts. The first part is written in
   &GAP;, and this consists of test routines and wrappers for functions in the 
   &linboxing; kernel module. The second part is the kernel
   module's interface to &GAP;, which is written in C. This handles the interface
@@ -39,7 +39,7 @@
   In the C++ part of the kernel module, the &GAP; objects such as vectors, 
   matrices and their elements are converted into the corresponding LinBox 
   data types. The requested LinBox function is then called, and the 
-  result converted back onto &GAP; objects.
+  result converted back into &GAP; objects.
   <P/>
   Currently, all &GAP; matrices are converted into dense matrices in the 
   LinBox library. LinBox provides good support for sparse matrices, but at 
