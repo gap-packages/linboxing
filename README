@@ -69,7 +69,7 @@ course, you can add this option to your GAP startup script.
 
 4.  RUNNING GAP WITH LINBOX
 
-The memory management in LinBox conficts with that in GAP, and if you run
+The memory management in LinBox conflicts with that in GAP, and if you run
 GAP with the standard settings and try to use the linboxing package, you are 
 likely to find that it exits abruptly with the message 'cannot extend the 
 workspace any more'. There are (currently) two solutions to this problem:

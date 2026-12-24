@@ -65,7 +65,7 @@
     The linear algebra routines provided by the &linboxing; package are, in the 
     majority of cases, considerably faster than the native &GAP; versions, and 
     scale better with matrix size. This speed is at the expense of memory, since 
-    the &GAP; matrices and vector must be copied into a memory format that 
+    the &GAP; matrices and vectors must be copied into a memory format that 
     LinBox can use.
 
   <Section>
